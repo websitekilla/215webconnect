@@ -1,61 +1,36 @@
-# 215 WEB CONNECT Website
-
-A modern, responsive website template customized for 215 WEB CONNECT. Built with HTML, CSS, and JavaScript.
-
-## Template Features
-
-- Responsive navigation with smooth scrolling
-- Modern and clean design with dark grey header (#515151)
-- Hero section with company branding
-- Services showcase section
-- Contact form
-- Mobile-friendly layout
-
-## File Structure
-
-- `index.html` - Main HTML template with 215 WEB CONNECT branding
-- `styles.css` - Pre-styled CSS with company colors
-- `script.js` - JavaScript for interactive functionality
-- `images/` - Directory for your images
-  - Place your logo as `logo.png` in this directory
-  - Logo dimensions: 200x60px
-  - Use PNG format with transparency
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
-1. Add your logo:
-   - Save the 215 WEB CONNECT logo as `logo.png` in the `images` directory
-   - Dimensions: 200x60px
-   - Use PNG format with transparency
-   - If no logo is added, the company name will be displayed instead
-2. Replace remaining placeholder text in `index.html` (marked with [brackets])
-3. Customize the color scheme in `styles.css` if needed
-4. Add your own images and content
-5. Update the contact form handling in `script.js` if needed
+First, run the development server:
 
-## Customization Guide
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-### HTML Content Replacement
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-Replace the following placeholders in `index.html`:
-- `[Your Compelling Tagline]`
-- `[Call to Action Text]`
-- `[About Section Title]`
-- `[Services Section Title]`
-- `[Service X Name]` and descriptions
-- `[Contact Section Title]`
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-### Style Customization
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-Current styling:
-- Header background: #515151
-- Navigation text: White with light blue hover (#66b3ff)
-- Logo size: 200x60px
+## Learn More
 
-## Browser Support
+To learn more about Next.js, take a look at the following resources:
 
-The template is compatible with all modern browsers:
-- Chrome
-- Firefox
-- Safari
-- Edge
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
