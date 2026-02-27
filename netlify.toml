@@ -1,30 +1,16 @@
 [build]
-  publish = "dist"
   command = "npm run build"
-  functions = "functions"
+  publish = ".next"
 
 [build.environment]
-  NODE_VERSION = "18.x"
-  NODE_ENV = "production"
-  ADMIN_USERNAME = "websitekilla"
-  ADMIN_PASSWORD = "Islam2025"
+  NODE_VERSION = "20.9.0"
+  NETLIFY_BUILD_DEBUG = "true"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
+  version = "4.29.2"
 
 [[redirects]]
   from = "/api/*"
-  to = "/.netlify/functions/api/:splat"
+  to = ".netlify/functions/:splat"
   status = 200
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
-  force = true
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-XSS-Protection = "1; mode=block"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "no-referrer-when-downgrade"
-    Content-Security-Policy = "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline';"
